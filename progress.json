@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:45:44.296Z",
+  "generated_at": "2026-12-12T17:47:36.783Z",
   "items": {
     "problem:1103": {
       "kind": "problem",
@@ -10,7 +10,7 @@
       "url": "https://www.deep-ml.com/problems/1103",
       "path": "problems/1103-filter-rows-with-where",
       "first_solved_at": "2026-12-12T17:45:39.216Z",
-      "last_pushed_at": "2026-12-12T17:45:39.216Z",
+      "last_pushed_at": "2026-12-12T17:47:35.851Z",
       "language": "sql",
       "lines": 5
     }
